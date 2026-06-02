@@ -1,0 +1,16 @@
+{
+  // 1. Associates CSS files with Tailwind for proper syntax highlighting
+  "files.associations": {
+    "*.css": "tailwindcss"
+  },
+  // 2. Enables IntelliSense suggestions within strings (e.g., className="...")
+  "editor.quickSuggestions": {
+    "strings": "on"
+  },
+  // 3. (Optional but recommended) Tells the extension which attributes contain classes
+  "tailwindCSS.classAttributes": ["class", "className", "ngClass"],
+  // 4. (Optional) Helps the extension find classes in complex template literals
+  "tailwindCSS.experimental.classRegex": [
+    ["clsx\\(([^)]*)\\)", "(?:'|\"|`)([^']*)(?:'|\"|`)"]
+  ]
+}
